@@ -1,0 +1,800 @@
+/* Cross-Browser Compatibility CSS Fixes */
+/* This file contains browser-specific fixes and fallbacks */
+
+/* ==========================================================================
+   Browser Detection Classes
+   ========================================================================== */
+
+/* These classes are added by the browser-compatibility.js script */
+.browser-ie .modern-feature {
+    display: none;
+}
+
+.browser-safari .webkit-fix {
+    -webkit-transform: translateZ(0);
+}
+
+.browser-firefox .moz-fix {
+    -moz-appearance: none;
+}
+
+/* ==========================================================================
+   CSS Grid Fallbacks
+   ========================================================================== */
+
+/* Fallback for browsers that don't support CSS Grid */
+@supports not (display: grid) {
+    .grid {
+        display: block;
+        width: 100%;
+    }
+    
+    .grid > * {
+        display: inline-block;
+        vertical-align: top;
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+    
+    /* Portfolio grid fallback */
+    @media (min-width: 768px) {
+        .grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-3 > * {
+            width: 48%;
+            margin-right: 2%;
+        }
+        
+        .grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-3 > *:nth-child(2n) {
+            margin-right: 0;
+        }
+    }
+    
+    @media (min-width: 1024px) {
+        .grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-3 > * {
+            width: 31.333%;
+            margin-right: 2%;
+        }
+        
+        .grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-3 > *:nth-child(3n) {
+            margin-right: 0;
+        }
+        
+        .grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-3 > *:nth-child(2n) {
+            margin-right: 2%;
+        }
+    }
+    
+    /* Services grid fallback */
+    .grid.grid-cols-1.md\\:grid-cols-2 > * {
+        width: 100%;
+    }
+    
+    @media (min-width: 768px) {
+        .grid.grid-cols-1.md\\:grid-cols-2 > * {
+            width: 48%;
+            margin-right: 2%;
+        }
+        
+        .grid.grid-cols-1.md\\:grid-cols-2 > *:nth-child(2n) {
+            margin-right: 0;
+        }
+    }
+}
+
+/* ==========================================================================
+   Flexbox Fallbacks
+   ========================================================================== */
+
+/* Fallback for browsers that don't support Flexbox */
+@supports not (display: flex) {
+    .flex {
+        display: block;
+        width: 100%;
+    }
+    
+    .flex > * {
+        display: inline-block;
+        vertical-align: top;
+    }
+    
+    .flex.justify-center {
+        text-align: center;
+    }
+    
+    .flex.justify-between > * {
+        width: 48%;
+    }
+    
+    .flex.justify-between > *:first-child {
+        float: left;
+    }
+    
+    .flex.justify-between > *:last-child {
+        float: right;
+    }
+    
+    .flex.items-center > * {
+        vertical-align: middle;
+    }
+    
+    /* Navigation fallback */
+    .flex.justify-between.items-center {
+        display: block;
+        width: 100%;
+    }
+    
+    .flex.justify-between.items-center > *:first-child {
+        float: left;
+    }
+    
+    .flex.justify-between.items-center > *:last-child {
+        float: right;
+    }
+    
+    /* Hero section fallback */
+    .flex.flex-col.md\\:flex-row {
+        display: block;
+        text-align: center;
+    }
+    
+    .flex.flex-col.md\\:flex-row > * {
+        display: block;
+        margin: 0 auto 1rem;
+    }
+}
+
+/* ==========================================================================
+   Internet Explorer Specific Fixes
+   ========================================================================== */
+
+/* IE 11 and below */
+.browser-ie {
+    /* Fix for IE box model */
+    * {
+        -webkit-box-sizing: border-box;
+        -moz-box-sizing: border-box;
+        box-sizing: border-box;
+    }
+    
+    /* Fix for IE min-height */
+    .min-h-screen {
+        height: auto !important;
+        height: 100vh;
+        min-height: 100vh;
+    }
+    
+    /* Fix for IE flexbox */
+    .flex {
+        display: -ms-flexbox;
+        display: flex;
+        -ms-flex-direction: row;
+        flex-direction: row;
+    }
+    
+    .flex-col {
+        -ms-flex-direction: column;
+        flex-direction: column;
+    }
+    
+    .justify-center {
+        -ms-flex-pack: center;
+        justify-content: center;
+    }
+    
+    .justify-between {
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+    }
+    
+    .items-center {
+        -ms-flex-align: center;
+        align-items: center;
+    }
+    
+    /* Fix for IE grid alternative */
+    .grid {
+        display: -ms-grid;
+        -ms-grid-columns: 1fr;
+        -ms-grid-rows: auto;
+    }
+    
+    /* Fix for IE transforms */
+    .transform {
+        -ms-transform: translateY(-8px) scale(1.02);
+        transform: translateY(-8px) scale(1.02);
+    }
+    
+    /* Fix for IE transitions */
+    .transition-all {
+        -ms-transition: all 0.3s ease;
+        transition: all 0.3s ease;
+    }
+}
+
+/* IE 10 and below */
+.browser-ie.browser-version-10,
+.browser-ie.browser-version-9,
+.browser-ie.browser-version-8 {
+    /* Additional fixes for older IE versions */
+    .rounded-lg {
+        border-radius: 0.5rem;
+        /* Remove rounded corners for IE8 */
+        border-radius: 0\9;
+    }
+    
+    .shadow-lg {
+        /* Remove shadows for IE8 */
+        box-shadow: none\9;
+    }
+    
+    .bg-gradient-to-br {
+        /* Fallback background for IE */
+        background: #2563eb;
+        /* Remove gradient for IE8 */
+        filter: none\9;
+    }
+}
+
+/* ==========================================================================
+   Safari Specific Fixes
+   ========================================================================== */
+
+.browser-safari {
+    /* Fix for Safari button styling */
+    button,
+    input[type="submit"],
+    input[type="button"] {
+        -webkit-appearance: none;
+        appearance: none;
+        -webkit-border-radius: 0;
+        border-radius: 0;
+    }
+    
+    /* Fix for Safari input styling */
+    input[type="email"],
+    input[type="text"],
+    input[type="url"],
+    select,
+    textarea {
+        -webkit-appearance: none;
+        appearance: none;
+        -webkit-border-radius: 0;
+        border-radius: 0;
+    }
+    
+    /* Fix for Safari smooth scrolling */
+    html {
+        -webkit-scroll-behavior: smooth;
+        scroll-behavior: smooth;
+    }
+    
+    /* Fix for Safari transform issues */
+    .portfolio-item,
+    .service-card,
+    .pricing-card {
+        -webkit-transform: translateZ(0);
+        transform: translateZ(0);
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+    }
+    
+    /* Fix for Safari flexbox bugs */
+    .flex {
+        -webkit-box-orient: horizontal;
+        -webkit-box-direction: normal;
+        -webkit-flex-direction: row;
+        flex-direction: row;
+    }
+    
+    .flex-col {
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+        -webkit-flex-direction: column;
+        flex-direction: column;
+    }
+    
+    /* Fix for Safari sticky positioning */
+    .sticky {
+        position: -webkit-sticky;
+        position: sticky;
+    }
+    
+    /* Fix for Safari date input */
+    input[type="date"] {
+        -webkit-appearance: none;
+        -webkit-border-radius: 0;
+    }
+}
+
+/* ==========================================================================
+   Firefox Specific Fixes
+   ========================================================================== */
+
+.browser-firefox {
+    /* Fix for Firefox button styling */
+    button,
+    input[type="submit"],
+    input[type="button"] {
+        -moz-appearance: none;
+        appearance: none;
+    }
+    
+    /* Fix for Firefox input styling */
+    input[type="email"],
+    input[type="text"],
+    input[type="url"],
+    select,
+    textarea {
+        -moz-appearance: none;
+        appearance: none;
+    }
+    
+    /* Fix for Firefox outline */
+    button::-moz-focus-inner,
+    input[type="submit"]::-moz-focus-inner,
+    input[type="button"]::-moz-focus-inner {
+        border: 0;
+        padding: 0;
+    }
+    
+    /* Fix for Firefox flexbox */
+    .flex {
+        display: -moz-box;
+        display: flex;
+    }
+    
+    /* Fix for Firefox scrollbar styling */
+    * {
+        scrollbar-width: thin;
+        scrollbar-color: #cbd5e0 #f7fafc;
+    }
+}
+
+/* ==========================================================================
+   Edge Specific Fixes
+   ========================================================================== */
+
+.browser-edge {
+    /* Fix for Edge input styling */
+    input[type="email"],
+    input[type="text"],
+    input[type="url"],
+    select,
+    textarea {
+        -ms-appearance: none;
+        appearance: none;
+    }
+    
+    /* Fix for Edge grid issues */
+    .grid {
+        -ms-grid-columns: 1fr;
+        -ms-grid-rows: auto;
+    }
+    
+    /* Fix for Edge flexbox issues */
+    .flex {
+        -ms-flex-direction: row;
+        flex-direction: row;
+        -ms-flex-wrap: nowrap;
+        flex-wrap: nowrap;
+    }
+    
+    .flex-col {
+        -ms-flex-direction: column;
+        flex-direction: column;
+    }
+    
+    .flex-wrap {
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    }
+    
+    /* Fix for Edge transforms */
+    .transform {
+        -ms-transform: translateY(-8px) scale(1.02);
+        transform: translateY(-8px) scale(1.02);
+    }
+}
+
+/* ==========================================================================
+   Chrome Specific Fixes
+   ========================================================================== */
+
+.browser-chrome {
+    /* Fix for Chrome autofill styling */
+    input:-webkit-autofill,
+    input:-webkit-autofill:hover,
+    input:-webkit-autofill:focus,
+    input:-webkit-autofill:active {
+        -webkit-box-shadow: 0 0 0 30px white inset !important;
+        -webkit-text-fill-color: #374151 !important;
+    }
+    
+    /* Fix for Chrome scrollbar styling */
+    ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+    
+    ::-webkit-scrollbar-track {
+        background: #f7fafc;
+    }
+    
+    ::-webkit-scrollbar-thumb {
+        background: #cbd5e0;
+        border-radius: 4px;
+    }
+    
+    ::-webkit-scrollbar-thumb:hover {
+        background: #a0aec0;
+    }
+}
+
+/* ==========================================================================
+   Mobile Browser Fixes
+   ========================================================================== */
+
+/* iOS Safari fixes */
+@supports (-webkit-touch-callout: none) {
+    /* Fix for iOS Safari viewport height */
+    .min-h-screen {
+        min-height: -webkit-fill-available;
+    }
+    
+    /* Fix for iOS Safari input zoom */
+    input[type="email"],
+    input[type="text"],
+    input[type="url"],
+    input[type="tel"],
+    input[type="number"],
+    select,
+    textarea {
+        font-size: 16px;
+    }
+    
+    /* Fix for iOS Safari button styling */
+    button,
+    input[type="submit"],
+    input[type="button"] {
+        -webkit-appearance: none;
+        appearance: none;
+        border-radius: 0;
+    }
+    
+    /* Fix for iOS Safari sticky header */
+    .sticky {
+        position: -webkit-sticky;
+        position: sticky;
+    }
+}
+
+/* Android browser fixes */
+@media screen and (-webkit-min-device-pixel-ratio: 0) and (min-device-width: 320px) {
+    /* Fix for Android input styling */
+    input[type="email"],
+    input[type="text"],
+    input[type="url"],
+    select,
+    textarea {
+        -webkit-appearance: none;
+        appearance: none;
+    }
+    
+    /* Fix for Android button styling */
+    button,
+    input[type="submit"],
+    input[type="button"] {
+        -webkit-appearance: none;
+        appearance: none;
+    }
+}
+
+/* ==========================================================================
+   High Contrast Mode Support
+   ========================================================================== */
+
+@media (prefers-contrast: high) {
+    /* Enhance contrast for accessibility */
+    .border {
+        border-width: 2px;
+    }
+    
+    .border-error {
+        border-width: 3px;
+    }
+    
+    .text-gray-600 {
+        color: #374151;
+    }
+    
+    .text-gray-500 {
+        color: #4b5563;
+    }
+    
+    .bg-gray-50 {
+        background-color: #f9fafb;
+        border: 1px solid #d1d5db;
+    }
+}
+
+/* ==========================================================================
+   Reduced Motion Support
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    /* Disable animations for users who prefer reduced motion */
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    
+    .animate-bounce,
+    .animate-spin {
+        animation: none !important;
+    }
+    
+    .transition-all {
+        transition: none !important;
+    }
+}
+
+/* ==========================================================================
+   Print Styles
+   ========================================================================== */
+
+@media print {
+    /* Hide interactive elements when printing */
+    .sticky,
+    #mobile-menu,
+    .animate-bounce,
+    #contact-form,
+    footer,
+    button,
+    .btn {
+        display: none !important;
+    }
+    
+    /* Optimize text for printing */
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+        color: black;
+        background: white;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+        color: black;
+    }
+    
+    .portfolio-item,
+    .service-card,
+    .pricing-card,
+    .faq-item {
+        page-break-inside: avoid;
+        margin-bottom: 1rem;
+        border: 1px solid #ccc;
+        padding: 1rem;
+    }
+    
+    /* Show URLs for links */
+    a[href]:after {
+        content: " (" attr(href) ")";
+        font-size: 10pt;
+        color: #666;
+    }
+    
+    /* Remove shadows and gradients */
+    * {
+        box-shadow: none !important;
+        text-shadow: none !important;
+        background-image: none !important;
+    }
+}
+
+/* ==========================================================================
+   Fallback Fonts
+   ========================================================================== */
+
+/* Ensure fonts load properly across all browsers */
+body,
+.font-sans {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* Fallback for when Inter font fails to load */
+@font-face {
+    font-family: 'Inter-fallback';
+    src: local('Arial'), local('Helvetica'), local('sans-serif');
+    font-display: swap;
+}
+
+/* ==========================================================================
+   Legacy Browser Support (IE8-9)
+   ========================================================================== */
+
+/* These styles only apply to very old browsers */
+.lt-ie10 {
+    /* Remove modern features for IE8-9 */
+    .rounded-lg,
+    .rounded-xl {
+        border-radius: 0;
+    }
+    
+    .shadow-lg,
+    .shadow-xl,
+    .shadow-2xl {
+        box-shadow: none;
+    }
+    
+    .bg-gradient-to-br,
+    .bg-gradient-to-r {
+        background-image: none;
+        background: #2563eb;
+    }
+    
+    .transform,
+    .transition-all {
+        /* Remove transforms and transitions */
+        transform: none;
+        transition: none;
+    }
+    
+    /* Simplify layout for IE8-9 */
+    .grid,
+    .flex {
+        display: block;
+        width: 100%;
+    }
+    
+    .grid > *,
+    .flex > * {
+        display: block;
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+}
+
+/* ==========================================================================
+   Feature Detection Fallbacks
+   ========================================================================== */
+
+/* These styles are applied when specific features are not supported */
+
+/* No CSS Grid support */
+.no-cssgrid .grid {
+    display: block;
+}
+
+.no-cssgrid .grid > * {
+    display: inline-block;
+    vertical-align: top;
+    width: 100%;
+}
+
+/* No Flexbox support */
+.no-flexbox .flex {
+    display: block;
+}
+
+.no-flexbox .flex > * {
+    display: inline-block;
+    vertical-align: top;
+}
+
+/* No CSS Transforms support */
+.no-csstransforms .transform {
+    /* Fallback hover effects without transforms */
+    margin-top: -8px;
+    margin-left: -4px;
+    margin-right: -4px;
+    margin-bottom: 8px;
+}
+
+/* No CSS Transitions support */
+.no-csstransitions .transition-all {
+    /* Remove transition properties */
+    transition: none;
+}
+
+/* No CSS Animations support */
+.no-cssanimations .animate-bounce,
+.no-cssanimations .animate-spin {
+    animation: none;
+}
+
+/* ==========================================================================
+   Utility Classes for Browser Fixes
+   ========================================================================== */
+
+/* Clearfix for float-based layouts */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Force hardware acceleration */
+.gpu-accelerated {
+    -webkit-transform: translateZ(0);
+    -moz-transform: translateZ(0);
+    -ms-transform: translateZ(0);
+    -o-transform: translateZ(0);
+    transform: translateZ(0);
+    -webkit-backface-visibility: hidden;
+    -moz-backface-visibility: hidden;
+    -ms-backface-visibility: hidden;
+    backface-visibility: hidden;
+    -webkit-perspective: 1000;
+    -moz-perspective: 1000;
+    -ms-perspective: 1000;
+    perspective: 1000;
+}
+
+/* Fix for sub-pixel rendering issues */
+.subpixel-fix {
+    -webkit-transform: translateZ(0);
+    -moz-transform: translateZ(0);
+    -ms-transform: translateZ(0);
+    -o-transform: translateZ(0);
+    transform: translateZ(0);
+}
+
+/* Fix for blurry text after transforms */
+.crisp-text {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+/* Fix for button focus outlines */
+.focus-visible:focus {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
+
+.focus-visible:focus:not(:focus-visible) {
+    outline: none;
+}
+
+/* ==========================================================================
+   Performance Optimizations
+   ========================================================================== */
+
+/* Optimize repaints and reflows */
+.will-change-transform {
+    will-change: transform;
+}
+
+.will-change-opacity {
+    will-change: opacity;
+}
+
+.will-change-scroll {
+    will-change: scroll-position;
+}
+
+/* Reset will-change after animations */
+.animation-finished {
+    will-change: auto;
+}
+
+/* Contain layout shifts */
+.contain-layout {
+    contain: layout;
+}
+
+.contain-style {
+    contain: style;
+}
+
+.contain-paint {
+    contain: paint;
+}
+
+.contain-all {
+    contain: layout style paint;
+}

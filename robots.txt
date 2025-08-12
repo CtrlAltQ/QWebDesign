@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://ctrlaltq.com/sitemap.xml
+
+# Disallow test and development files
+Disallow: /test-*
+Disallow: /browser-test.html
+Disallow: /performance-test.html
+Disallow: /responsive-test.html
+Disallow: /test-runner.html
+Disallow: /test-analytics.html
+Disallow: /run-browser-tests.js
+Disallow: /verify-analytics.js
+Disallow: /*.md$
+Disallow: /.kiro/
+Disallow: /.vscode/
+Disallow: /Alt-Studio/

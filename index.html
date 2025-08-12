@@ -1,0 +1,1655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CtrlAltQ - Professional web design services with free 5-minute Loom teardowns and fixed-price quotes. Transform your website into a lead-generating machine.">
+    <meta name="keywords" content="web design, website redesign, landing pages, freelance web designer, website teardown, fixed price quotes">
+    <meta name="author" content="CtrlAltQ">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="CtrlAltQ - Professional Web Design Services">
+    <meta property="og:description" content="Get a free 5-minute Loom teardown of your website plus a fixed-price quote. Professional web design services that convert visitors into customers.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ctrlaltq.com">
+    <meta property="og:image" content="https://ctrlaltq.com/og-image.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@ctrlaltq">
+    <meta name="twitter:creator" content="@ctrlaltq">
+    <meta name="twitter:title" content="CtrlAltQ - Professional Web Design Services">
+    <meta name="twitter:description" content="Get a free 5-minute Loom teardown of your website plus a fixed-price quote.">
+    <meta name="twitter:image" content="https://ctrlaltq.com/twitter-image.jpg">
+    <meta name="twitter:image:alt" content="CtrlAltQ Web Design Services - Free Website Teardown">
+    
+    <!-- Additional Open Graph Tags -->
+    <meta property="og:site_name" content="CtrlAltQ">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="CtrlAltQ Web Design Services - Free Website Teardown">
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <meta name="distribution" content="global">
+    <meta name="rating" content="general">
+    <meta name="theme-color" content="#2563eb">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://ctrlaltq.com">
+    
+    <!-- Hreflang for international SEO -->
+    <link rel="alternate" hreflang="en" href="https://ctrlaltq.com">
+    <link rel="alternate" hreflang="x-default" href="https://ctrlaltq.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    <title>CtrlAltQ - Professional Web Design Services | Free Website Teardown</title>
+    
+    <!-- Resource hints for performance -->
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+    <link rel="dns-prefetch" href="https://www.google-analytics.com">
+    
+    <!-- Tailwind CSS CDN with optimized loading -->
+    <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563eb',
+                        secondary: '#10b981',
+                        success: '#059669',
+                        error: '#dc2626'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    
+    <!-- Critical CSS inlined for faster initial render -->
+    <style>
+        /* Critical above-the-fold styles */
+        body { font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+        .sticky { position: sticky; top: 0; z-index: 50; }
+        .hidden { display: none; }
+        .smooth-scroll { scroll-behavior: smooth; }
+        .hero-content { animation: fadeInUp 0.8s ease-out; }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        .lazy { opacity: 0; transition: opacity 0.3s ease-in-out; }
+        .loaded { opacity: 1; }
+        /* Prevent layout shift */
+        img { height: auto; max-width: 100%; }
+        .portfolio-item, .service-card, .pricing-card { will-change: transform; }
+    </style>
+    
+    <!-- Non-critical CSS loaded asynchronously -->
+    <link rel="preload" href="css/styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="css/styles.css"></noscript>
+    
+    <!-- Browser compatibility CSS -->
+    <link rel="preload" href="css/browser-fixes.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="css/browser-fixes.css"></noscript>
+    
+    <!-- Google Analytics 4 -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 Measurement ID (e.g., G-XXXXXXXXXX) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID', {
+            page_title: 'CtrlAltQ - Professional Web Design Services',
+            page_location: window.location.href,
+            send_page_view: true,
+            // Enhanced measurement settings
+            enhanced_measurement: {
+                scroll_events: true,
+                outbound_clicks: true,
+                site_search: false,
+                video_engagement: false,
+                file_downloads: true
+            }
+        });
+        
+        // Custom conversion event configuration
+        gtag('config', 'GA_MEASUREMENT_ID', {
+            custom_map: {
+                'custom_parameter_1': 'form_name',
+                'custom_parameter_2': 'project_type'
+            }
+        });
+    </script>
+    
+    <!-- Optimized font loading with display=swap for better performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "CtrlAltQ",
+        "description": "Professional web design services with free 5-minute Loom teardowns and fixed-price quotes. Transform your website into a lead-generating machine.",
+        "url": "https://ctrlaltq.com",
+        "logo": "https://ctrlaltq.com/logo.png",
+        "image": "https://ctrlaltq.com/og-image.jpg",
+        "serviceType": "Web Design",
+        "provider": {
+            "@type": "Person",
+            "name": "CtrlAltQ",
+            "jobTitle": "Freelance Web Designer"
+        },
+        "areaServed": {
+            "@type": "Place",
+            "name": "Worldwide"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Web Design Services",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Website Redesign",
+                        "description": "Complete website redesign to improve user experience and conversion rates"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "New Website Design",
+                        "description": "Custom website design from scratch with modern, responsive layouts"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Landing Page Design",
+                        "description": "High-converting single-page designs focused on lead generation"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "E-commerce Design",
+                        "description": "Online store design and optimization to reduce cart abandonment"
+                    }
+                }
+            ]
+        },
+        "offers": [
+            {
+                "@type": "Offer",
+                "name": "Essential Package",
+                "description": "Single landing page design with mobile-responsive layout",
+                "price": "2500",
+                "priceCurrency": "USD",
+                "priceValidUntil": "2025-12-31",
+                "availability": "https://schema.org/InStock"
+            },
+            {
+                "@type": "Offer",
+                "name": "Professional Package",
+                "description": "Complete website solution for growing businesses",
+                "price": "4500",
+                "priceCurrency": "USD",
+                "priceValidUntil": "2025-12-31",
+                "availability": "https://schema.org/InStock"
+            },
+            {
+                "@type": "Offer",
+                "name": "Enterprise Package",
+                "description": "Full-scale solution for established businesses",
+                "price": "7500",
+                "priceCurrency": "USD",
+                "priceValidUntil": "2025-12-31",
+                "availability": "https://schema.org/InStock"
+            }
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "Customer Service",
+            "availableLanguage": "English"
+        }
+    }
+    </script>
+    
+    <!-- FAQ Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What's included in the free website teardown?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "I'll record a personalized 5-minute Loom video analyzing your current website's design, user experience, conversion potential, and technical performance. You'll get specific recommendations for improvements plus a transparent, fixed-price quote for implementing the changes."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How long does the design process take?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Timeline depends on the package: Essential (1-2 weeks), Professional (3-4 weeks), Enterprise (5-6 weeks). I provide a detailed project timeline upfront so you know exactly what to expect and when."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Do you work with existing websites or only create new ones?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "I do both! I can redesign your existing website to improve its performance and user experience, or create a completely new website from scratch. The free teardown will help determine the best approach for your specific situation."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What makes your pricing different from other web designers?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "I offer completely transparent, fixed-price packages with no hidden fees or hourly billing surprises. You'll know exactly what you're paying upfront, what's included, and when it will be delivered. No scope creep, no surprise charges."
+                }
+            }
+        ]
+    }
+    </script>
+    
+    <!-- Organization Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "CtrlAltQ",
+        "url": "https://ctrlaltq.com",
+        "logo": "https://ctrlaltq.com/logo.png",
+        "description": "Professional web design services with free website teardowns and fixed-price quotes",
+        "foundingDate": "2024",
+        "founder": {
+            "@type": "Person",
+            "name": "CtrlAltQ"
+        },
+        "sameAs": [
+            "https://twitter.com/ctrlaltq",
+            "https://linkedin.com/company/ctrlaltq"
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+1-555-0123",
+            "contactType": "Customer Service",
+            "email": "hello@ctrlaltq.com",
+            "availableLanguage": "English"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "US"
+        }
+    }
+    </script>
+    
+    <!-- WebSite Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "CtrlAltQ",
+        "url": "https://ctrlaltq.com",
+        "description": "Professional web design services with free 5-minute Loom teardowns and fixed-price quotes",
+        "publisher": {
+            "@type": "Organization",
+            "name": "CtrlAltQ"
+        },
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://ctrlaltq.com/?s={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+</head><body class="font-sans antialiased bg-white text-gray-900 leading-relaxed">
+    <!-- Navigation Header -->
+    <header id="navigation" class="bg-white shadow-sm sticky top-0 z-50 transition-all duration-300" role="banner">
+        <nav class="container mx-auto px-4 py-4" role="navigation" aria-label="Main navigation">
+            <div class="flex justify-between items-center">
+                <!-- Brand Logo -->
+                <div class="text-2xl font-bold text-primary hover:text-blue-700 transition-colors duration-300">
+                    <a href="#hero" class="smooth-scroll">CtrlAltQ</a>
+                </div>
+                
+                <!-- Desktop Navigation Links -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#hero" class="smooth-scroll nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">Home</a>
+                    <a href="#portfolio" class="smooth-scroll nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">Portfolio</a>
+                    <a href="#services" class="smooth-scroll nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">Services</a>
+                    <a href="#pricing" class="smooth-scroll nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">Pricing</a>
+                    <a href="#faq" class="smooth-scroll nav-link text-gray-700 hover:text-primary font-medium transition-colors duration-300">FAQ</a>
+                    <a href="#contact" class="smooth-scroll nav-link bg-primary text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-all duration-300 font-medium">Get Started</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-primary focus:outline-none focus:text-primary transition-colors duration-300" aria-label="Toggle mobile menu">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path class="hamburger-line-1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16"></path>
+                            <path class="hamburger-line-2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 12h16"></path>
+                            <path class="hamburger-line-3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="md:hidden mt-4 pb-4 hidden">
+                <div class="flex flex-col space-y-4">
+                    <a href="#hero" class="smooth-scroll mobile-nav-link text-gray-700 hover:text-primary font-medium py-2 px-4 rounded-lg hover:bg-gray-50 transition-all duration-300">Home</a>
+                    <a href="#portfolio" class="smooth-scroll mobile-nav-link text-gray-700 hover:text-primary font-medium py-2 px-4 rounded-lg hover:bg-gray-50 transition-all duration-300">Portfolio</a>
+                    <a href="#services" class="smooth-scroll mobile-nav-link text-gray-700 hover:text-primary font-medium py-2 px-4 rounded-lg hover:bg-gray-50 transition-all duration-300">Services</a>
+                    <a href="#pricing" class="smooth-scroll mobile-nav-link text-gray-700 hover:text-primary font-medium py-2 px-4 rounded-lg hover:bg-gray-50 transition-all duration-300">Pricing</a>
+                    <a href="#faq" class="smooth-scroll mobile-nav-link text-gray-700 hover:text-primary font-medium py-2 px-4 rounded-lg hover:bg-gray-50 transition-all duration-300">FAQ</a>
+                    <a href="#contact" class="smooth-scroll mobile-nav-link bg-primary text-white font-medium py-3 px-4 rounded-lg hover:bg-blue-700 transition-all duration-300 text-center">Get Started</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main role="main">
+        <!-- Hero Section -->
+        <section id="hero" class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen flex items-center py-20" aria-label="Hero section with main value proposition">
+            <div class="container mx-auto px-4">
+                <div class="text-center max-w-4xl mx-auto hero-content">
+                    <!-- Main Headline -->
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-6 leading-tight">
+                        Get Your <span class="text-primary">Free Website Teardown</span> + Fixed-Price Quote
+                    </h1>
+                    
+                    <!-- Subheadline -->
+                    <p class="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed max-w-3xl mx-auto">
+                        I'll record a personalized 5-minute Loom video analyzing your website's design, user experience, and conversion potential — then provide a transparent, fixed-price quote for improvements.
+                    </p>
+                    
+                    <!-- Value Points -->
+                    <div class="flex flex-col md:flex-row justify-center items-center gap-6 mb-10 text-gray-700">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="font-medium">100% Free Analysis</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="font-medium">Fixed-Price Quotes</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                            </svg>
+                            <span class="font-medium">No Surprises</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Primary CTA -->
+                    <div class="space-y-4 md:space-y-0 md:space-x-4 md:flex md:justify-center">
+                        <a href="#contact" class="smooth-scroll inline-block bg-primary text-white text-lg font-semibold px-8 py-4 rounded-lg hover:bg-blue-700 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
+                            Get Your Free Website Teardown
+                        </a>
+                        <a href="#portfolio" class="smooth-scroll inline-block border-2 border-primary text-primary text-lg font-semibold px-8 py-4 rounded-lg hover:bg-primary hover:text-white transition-all duration-300">
+                            View My Work
+                        </a>
+                    </div>
+                    
+                    <!-- Social Proof / Trust Indicator -->
+                    <div class="mt-12 text-gray-500">
+                        <p class="text-sm mb-4">Trusted by businesses to improve their online presence</p>
+                        <div class="flex justify-center items-center gap-8 opacity-60">
+                            <!-- Placeholder for client logos or testimonial indicators -->
+                            <div class="w-16 h-8 bg-gray-300 rounded"></div>
+                            <div class="w-16 h-8 bg-gray-300 rounded"></div>
+                            <div class="w-16 h-8 bg-gray-300 rounded"></div>
+                            <div class="w-16 h-8 bg-gray-300 rounded"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scroll Down Indicator -->
+            <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+                <a href="#portfolio" class="smooth-scroll text-gray-400 hover:text-primary transition-colors duration-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="py-20 bg-white" aria-label="Portfolio showcase">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16 fade-in-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Recent Work</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        See how I've helped businesses transform their websites into conversion-focused lead generation machines
+                    </p>
+                </div>
+                
+                <!-- Portfolio Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Portfolio Item 1 -->
+                    <div class="portfolio-item group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                        <div class="relative overflow-hidden">
+                            <!-- Optimized placeholder with lazy loading support -->
+                            <div class="w-full h-64 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center lazy-placeholder" 
+                                 data-bg="/images/portfolio/techgear-store.jpg" 
+                                 style="background-size: cover; background-position: center;">
+                                <div class="text-center">
+                                    <div class="w-16 h-16 bg-primary rounded-lg mx-auto mb-4 flex items-center justify-center">
+                                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                                        </svg>
+                                    </div>
+                                    <p class="text-sm text-gray-600">E-commerce Store</p>
+                                </div>
+                            </div>
+                            <div class="absolute inset-0 bg-primary bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300"></div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2 group-hover:text-primary transition-colors duration-300">
+                                TechGear Online Store
+                            </h3>
+                            <p class="text-gray-600 mb-4 leading-relaxed">
+                                Complete e-commerce redesign that increased conversion rates by 45% and reduced cart abandonment by 30%.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">E-commerce</span>
+                                <span class="px-3 py-1 bg-green-100 text-green-800 text-sm rounded-full">Conversion Optimization</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-500">4 weeks delivery</span>
+                                <button class="text-primary hover:text-blue-700 font-medium text-sm transition-colors duration-300">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 2 -->
+                    <div class="portfolio-item group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                        <div class="relative overflow-hidden">
+                            <!-- Optimized placeholder with lazy loading support -->
+                            <div class="w-full h-64 bg-gradient-to-br from-green-100 to-green-200 flex items-center justify-center lazy-placeholder" 
+                                 data-bg="/images/portfolio/cloudsync-saas.jpg" 
+                                 style="background-size: cover; background-position: center;">
+                                <div class="text-center">
+                                    <div class="w-16 h-16 bg-secondary rounded-lg mx-auto mb-4 flex items-center justify-center">
+                                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                        </svg>
+                                    </div>
+                                    <p class="text-sm text-gray-600">SaaS Landing Page</p>
+                                </div>
+                            </div>
+                            <div class="absolute inset-0 bg-secondary bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300"></div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2 group-hover:text-secondary transition-colors duration-300">
+                                CloudSync SaaS Platform
+                            </h3>
+                            <p class="text-gray-600 mb-4 leading-relaxed">
+                                High-converting landing page that generated 200+ qualified leads in the first month after launch.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-purple-100 text-purple-800 text-sm rounded-full">SaaS</span>
+                                <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">Lead Generation</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-500">2 weeks delivery</span>
+                                <button class="text-secondary hover:text-green-700 font-medium text-sm transition-colors duration-300">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 3 -->
+                    <div class="portfolio-item group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                        <div class="relative overflow-hidden">
+                            <div class="w-full h-64 bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="w-16 h-16 bg-purple-600 rounded-lg mx-auto mb-4 flex items-center justify-center">
+                                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                                        </svg>
+                                    </div>
+                                    <p class="text-sm text-gray-600">Educational Platform</p>
+                                </div>
+                            </div>
+                            <div class="absolute inset-0 bg-purple-600 bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300"></div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2 group-hover:text-purple-600 transition-colors duration-300">
+                                LearnFast Academy
+                            </h3>
+                            <p class="text-gray-600 mb-4 leading-relaxed">
+                                Modern educational platform redesign that improved user engagement by 60% and course completion rates by 35%.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-indigo-100 text-indigo-800 text-sm rounded-full">Education</span>
+                                <span class="px-3 py-1 bg-pink-100 text-pink-800 text-sm rounded-full">UX Redesign</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-500">6 weeks delivery</span>
+                                <button class="text-purple-600 hover:text-purple-700 font-medium text-sm transition-colors duration-300">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 4 -->
+                    <div class="portfolio-item group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                        <div class="relative overflow-hidden">
+                            <div class="w-full h-64 bg-gradient-to-br from-orange-100 to-orange-200 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="w-16 h-16 bg-orange-500 rounded-lg mx-auto mb-4 flex items-center justify-center">
+                                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                                        </svg>
+                                    </div>
+                                    <p class="text-sm text-gray-600">Restaurant Website</p>
+                                </div>
+                            </div>
+                            <div class="absolute inset-0 bg-orange-500 bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300"></div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2 group-hover:text-orange-500 transition-colors duration-300">
+                                Bella Vista Restaurant
+                            </h3>
+                            <p class="text-gray-600 mb-4 leading-relaxed">
+                                Mobile-first restaurant website with online ordering that increased takeout orders by 80% during launch month.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-red-100 text-red-800 text-sm rounded-full">Restaurant</span>
+                                <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">Mobile-First</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-500">3 weeks delivery</span>
+                                <button class="text-orange-500 hover:text-orange-600 font-medium text-sm transition-colors duration-300">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 5 -->
+                    <div class="portfolio-item group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                        <div class="relative overflow-hidden">
+                            <div class="w-full h-64 bg-gradient-to-br from-teal-100 to-teal-200 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="w-16 h-16 bg-teal-500 rounded-lg mx-auto mb-4 flex items-center justify-center">
+                                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                    </div>
+                                    <p class="text-sm text-gray-600">Healthcare Portal</p>
+                                </div>
+                            </div>
+                            <div class="absolute inset-0 bg-teal-500 bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300"></div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2 group-hover:text-teal-500 transition-colors duration-300">
+                                HealthCare Connect
+                            </h3>
+                            <p class="text-gray-600 mb-4 leading-relaxed">
+                                Patient portal redesign focused on accessibility and ease of use, reducing support calls by 50%.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-teal-100 text-teal-800 text-sm rounded-full">Healthcare</span>
+                                <span class="px-3 py-1 bg-gray-100 text-gray-800 text-sm rounded-full">Accessibility</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-500">5 weeks delivery</span>
+                                <button class="text-teal-500 hover:text-teal-600 font-medium text-sm transition-colors duration-300">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Portfolio Item 6 -->
+                    <div class="portfolio-item group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 overflow-hidden">
+                        <div class="relative overflow-hidden">
+                            <div class="w-full h-64 bg-gradient-to-br from-pink-100 to-pink-200 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="w-16 h-16 bg-pink-500 rounded-lg mx-auto mb-4 flex items-center justify-center">
+                                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                                        </svg>
+                                    </div>
+                                    <p class="text-sm text-gray-600">Wedding Planner</p>
+                                </div>
+                            </div>
+                            <div class="absolute inset-0 bg-pink-500 bg-opacity-0 group-hover:bg-opacity-10 transition-all duration-300"></div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-2 group-hover:text-pink-500 transition-colors duration-300">
+                                Dream Weddings Co.
+                            </h3>
+                            <p class="text-gray-600 mb-4 leading-relaxed">
+                                Elegant wedding planner website with booking system that doubled inquiry rates and streamlined client onboarding.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="px-3 py-1 bg-pink-100 text-pink-800 text-sm rounded-full">Events</span>
+                                <span class="px-3 py-1 bg-purple-100 text-purple-800 text-sm rounded-full">Booking System</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-sm text-gray-500">4 weeks delivery</span>
+                                <button class="text-pink-500 hover:text-pink-600 font-medium text-sm transition-colors duration-300">
+                                    View Details →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio CTA -->
+                <div class="text-center mt-16">
+                    <p class="text-lg text-gray-600 mb-6">
+                        Ready to see similar results for your business?
+                    </p>
+                    <a href="#contact" class="smooth-scroll inline-block bg-primary text-white text-lg font-semibold px-8 py-4 rounded-lg hover:bg-blue-700 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
+                        Get Your Free Website Analysis
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-gray-50" aria-label="Services offered">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16 fade-in-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What I Can Do For You</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        From complete redesigns to targeted landing pages, I offer transparent, fixed-price web design services that focus on converting visitors into customers.
+                    </p>
+                </div>
+                
+                <!-- Services Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Service Card 1: Website Redesign -->
+                    <div class="service-card bg-white rounded-xl p-8 shadow-lg hover:shadow-xl group">
+                        <div class="text-center">
+                            <!-- Icon -->
+                            <div class="service-icon w-16 h-16 bg-primary rounded-lg mx-auto mb-6 flex items-center justify-center group-hover:bg-blue-700">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            
+                            <!-- Title -->
+                            <h3 class="text-xl font-semibold text-gray-900 mb-4 group-hover:text-primary transition-colors duration-300">
+                                Website Redesign
+                            </h3>
+                            
+                            <!-- Description -->
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Transform your existing website into a modern, conversion-focused design that reflects your brand and drives results.
+                            </p>
+                            
+                            <!-- Timeline -->
+                            <div class="flex items-center justify-center text-sm text-gray-500 mb-4">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="font-medium">4-6 weeks</span>
+                            </div>
+                            
+                            <!-- Features -->
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    Mobile-first design
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    SEO optimization
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    Performance optimization
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Service Card 2: New Website -->
+                    <div class="service-card bg-white rounded-xl p-8 shadow-lg hover:shadow-xl group">
+                        <div class="text-center">
+                            <!-- Icon -->
+                            <div class="service-icon w-16 h-16 bg-secondary rounded-lg mx-auto mb-6 flex items-center justify-center group-hover:bg-green-700">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4"></path>
+                                </svg>
+                            </div>
+                            
+                            <!-- Title -->
+                            <h3 class="text-xl font-semibold text-gray-900 mb-4 group-hover:text-secondary transition-colors duration-300">
+                                New Website
+                            </h3>
+                            
+                            <!-- Description -->
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Build a brand new website from scratch with modern design principles and conversion optimization built-in from day one.
+                            </p>
+                            
+                            <!-- Timeline -->
+                            <div class="flex items-center justify-center text-sm text-gray-500 mb-4">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="font-medium">3-5 weeks</span>
+                            </div>
+                            
+                            <!-- Features -->
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    Custom design system
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    Content strategy
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    Analytics setup
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Service Card 3: Landing Pages -->
+                    <div class="service-card bg-white rounded-xl p-8 shadow-lg hover:shadow-xl group">
+                        <div class="text-center">
+                            <!-- Icon -->
+                            <div class="service-icon w-16 h-16 bg-purple-600 rounded-lg mx-auto mb-6 flex items-center justify-center group-hover:bg-purple-700">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                </svg>
+                            </div>
+                            
+                            <!-- Title -->
+                            <h3 class="text-xl font-semibold text-gray-900 mb-4 group-hover:text-purple-600 transition-colors duration-300">
+                                Landing Pages
+                            </h3>
+                            
+                            <!-- Description -->
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                High-converting single-page designs focused on one specific goal - whether that's lead generation, sales, or sign-ups.
+                            </p>
+                            
+                            <!-- Timeline -->
+                            <div class="flex items-center justify-center text-sm text-gray-500 mb-4">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="font-medium">1-2 weeks</span>
+                            </div>
+                            
+                            <!-- Features -->
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    Conversion optimization
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    A/B testing ready
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    Form integration
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Service Card 4: E-commerce -->
+                    <div class="service-card bg-white rounded-xl p-8 shadow-lg hover:shadow-xl group">
+                        <div class="text-center">
+                            <!-- Icon -->
+                            <div class="service-icon w-16 h-16 bg-orange-500 rounded-lg mx-auto mb-6 flex items-center justify-center group-hover:bg-orange-600">
+                                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17M17 13v6a2 2 0 01-2 2H9a2 2 0 01-2-2v-6m8 0V9a2 2 0 00-2-2H9a2 2 0 00-2 2v4.01"></path>
+                                </svg>
+                            </div>
+                            
+                            <!-- Title -->
+                            <h3 class="text-xl font-semibold text-gray-900 mb-4 group-hover:text-orange-500 transition-colors duration-300">
+                                E-commerce
+                            </h3>
+                            
+                            <!-- Description -->
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                Online store design and optimization focused on reducing cart abandonment and increasing average order value.
+                            </p>
+                            
+                            <!-- Timeline -->
+                            <div class="flex items-center justify-center text-sm text-gray-500 mb-4">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <span class="font-medium">6-8 weeks</span>
+                            </div>
+                            
+                            <!-- Features -->
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    Product page optimization
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    Checkout optimization
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="w-4 h-4 text-secondary mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    Mobile commerce focus
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Call to Action -->
+                <div class="text-center mt-16">
+                    <p class="text-lg text-gray-600 mb-6">
+                        Not sure which service is right for you? Let's discuss your project.
+                    </p>
+                    <a href="#contact" class="smooth-scroll inline-block bg-primary text-white text-lg font-semibold px-8 py-4 rounded-lg hover:bg-blue-700 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl">
+                        Get Your Free Consultation
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-20 bg-white" aria-label="Pricing packages">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16 fade-in-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Transparent, Fixed-Price Packages</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        No surprises, no hourly billing. Choose the package that fits your needs and get a clear timeline and deliverables upfront.
+                    </p>
+                </div>
+                
+                <!-- Pricing Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <!-- Essential Package -->
+                    <div class="pricing-card bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 relative overflow-hidden">
+                        <div class="p-8">
+                            <!-- Package Header -->
+                            <div class="text-center mb-8">
+                                <div class="w-16 h-16 bg-blue-100 rounded-full mx-auto mb-4 flex items-center justify-center">
+                                    <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-2">Essential</h3>
+                                <p class="text-gray-600 mb-4">Perfect for small businesses and startups</p>
+                                <div class="text-4xl font-bold text-gray-900 mb-2">
+                                    $2,500
+                                    <span class="text-lg font-normal text-gray-500">fixed price</span>
+                                </div>
+                                <p class="text-sm text-gray-500">1-2 week delivery</p>
+                            </div>
+                            
+                            <!-- Features List -->
+                            <ul class="space-y-4 mb-8">
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Single landing page design</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Mobile-responsive design</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Contact form integration</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Basic SEO optimization</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">2 rounds of revisions</span>
+                                </li>
+                            </ul>
+                            
+                            <!-- CTA Button -->
+                            <a href="#contact" class="smooth-scroll block w-full bg-primary text-white text-center font-semibold py-4 px-6 rounded-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105">
+                                Get Started - Essential
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Professional Package (Featured) -->
+                    <div class="pricing-card bg-white rounded-2xl shadow-2xl hover:shadow-3xl transition-all duration-300 transform hover:-translate-y-2 border-2 border-primary relative overflow-hidden">
+                        <!-- Popular Badge -->
+                        <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                            <div class="bg-primary text-white px-6 py-2 rounded-full text-sm font-semibold">
+                                Most Popular
+                            </div>
+                        </div>
+                        
+                        <div class="p-8 pt-12">
+                            <!-- Package Header -->
+                            <div class="text-center mb-8">
+                                <div class="w-16 h-16 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center">
+                                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-2">Professional</h3>
+                                <p class="text-gray-600 mb-4">Complete website solution for growing businesses</p>
+                                <div class="text-4xl font-bold text-gray-900 mb-2">
+                                    $4,500
+                                    <span class="text-lg font-normal text-gray-500">fixed price</span>
+                                </div>
+                                <p class="text-sm text-gray-500">3-4 week delivery</p>
+                            </div>
+                            
+                            <!-- Features List -->
+                            <ul class="space-y-4 mb-8">
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Up to 5 pages (Home, About, Services, Contact, etc.)</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Custom design system & branding</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Advanced SEO optimization</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Google Analytics setup</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Performance optimization</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">3 rounds of revisions</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">30 days post-launch support</span>
+                                </li>
+                            </ul>
+                            
+                            <!-- CTA Button -->
+                            <a href="#contact" class="smooth-scroll block w-full bg-primary text-white text-center font-semibold py-4 px-6 rounded-lg hover:bg-blue-700 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                                Get Started - Professional
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Enterprise Package -->
+                    <div class="pricing-card bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 relative overflow-hidden">
+                        <div class="p-8">
+                            <!-- Package Header -->
+                            <div class="text-center mb-8">
+                                <div class="w-16 h-16 bg-purple-100 rounded-full mx-auto mb-4 flex items-center justify-center">
+                                    <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-2">Enterprise</h3>
+                                <p class="text-gray-600 mb-4">Full-scale solution for established businesses</p>
+                                <div class="text-4xl font-bold text-gray-900 mb-2">
+                                    $7,500
+                                    <span class="text-lg font-normal text-gray-500">fixed price</span>
+                                </div>
+                                <p class="text-sm text-gray-500">5-6 week delivery</p>
+                            </div>
+                            
+                            <!-- Features List -->
+                            <ul class="space-y-4 mb-8">
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Up to 10 pages + blog setup</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">E-commerce integration (up to 50 products)</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Advanced conversion optimization</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Custom integrations & automations</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Priority support & training</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">Unlimited revisions during development</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <svg class="w-5 h-5 text-secondary mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span class="text-gray-700">90 days post-launch support</span>
+                                </li>
+                            </ul>
+                            
+                            <!-- CTA Button -->
+                            <a href="#contact" class="smooth-scroll block w-full bg-purple-600 text-white text-center font-semibold py-4 px-6 rounded-lg hover:bg-purple-700 transition-all duration-300 transform hover:scale-105">
+                                Get Started - Enterprise
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Additional Information -->
+                <div class="text-center mt-16">
+                    <div class="bg-gray-50 rounded-2xl p-8 max-w-4xl mx-auto">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">What's Included in Every Package</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+                            <div class="flex items-start">
+                                <svg class="w-6 h-6 text-secondary mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-1">Free Website Teardown</h4>
+                                    <p class="text-gray-600 text-sm">5-minute Loom video analysis before we start</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-6 h-6 text-secondary mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-1">Mobile-First Design</h4>
+                                    <p class="text-gray-600 text-sm">Optimized for all devices and screen sizes</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <svg class="w-6 h-6 text-secondary mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-1">No Hidden Fees</h4>
+                                    <p class="text-gray-600 text-sm">Fixed price includes everything listed</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 pt-6 border-t border-gray-200">
+                            <p class="text-gray-600 mb-4">
+                                <strong>Need something custom?</strong> I also offer hourly consulting at $150/hour for specialized projects or ongoing maintenance.
+                            </p>
+                            <a href="#contact" class="smooth-scroll inline-block bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-700 transition-all duration-300">
+                                Discuss Custom Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-20 bg-gray-50" aria-label="Frequently asked questions">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16 fade-in-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Get answers to common questions about my web design process, pricing, and services
+                    </p>
+                </div>
+                
+                <!-- FAQ Accordion -->
+                <div class="max-w-3xl mx-auto">
+                    <!-- FAQ Item 1 -->
+                    <div class="faq-item bg-white rounded-lg shadow-sm mb-4 overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset hover:bg-gray-50 transition-colors duration-300" aria-expanded="false">
+                            <div class="flex justify-between items-center">
+                                <h4 class="text-lg font-semibold text-gray-900 pr-4">
+                                    What's included in the free website teardown?
+                                </h4>
+                                <svg class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-600 leading-relaxed">
+                                <p>Your free teardown includes a personalized 5-minute Loom video where I analyze your website's design, user experience, conversion optimization opportunities, and mobile responsiveness. I'll also provide specific recommendations for improvements and a transparent fixed-price quote for implementing the changes.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 2 -->
+                    <div class="faq-item bg-white rounded-lg shadow-sm mb-4 overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset hover:bg-gray-50 transition-colors duration-300" aria-expanded="false">
+                            <div class="flex justify-between items-center">
+                                <h4 class="text-lg font-semibold text-gray-900 pr-4">
+                                    How long does the design process take?
+                                </h4>
+                                <svg class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-600 leading-relaxed">
+                                <p>Timeline depends on the package you choose: Landing pages take 1-2 weeks, Business websites take 3-4 weeks, and Enterprise solutions take 5-6 weeks. I provide regular updates throughout the process and work efficiently to meet deadlines without compromising quality.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 3 -->
+                    <div class="faq-item bg-white rounded-lg shadow-sm mb-4 overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset hover:bg-gray-50 transition-colors duration-300" aria-expanded="false">
+                            <div class="flex justify-between items-center">
+                                <h4 class="text-lg font-semibold text-gray-900 pr-4">
+                                    Do you work with existing websites or only create new ones?
+                                </h4>
+                                <svg class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-600 leading-relaxed">
+                                <p>I work with both! I can redesign your existing website to improve its performance and user experience, or create a completely new website from scratch. The free teardown will help determine the best approach for your specific situation.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 4 -->
+                    <div class="faq-item bg-white rounded-lg shadow-sm mb-4 overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset hover:bg-gray-50 transition-colors duration-300" aria-expanded="false">
+                            <div class="flex justify-between items-center">
+                                <h4 class="text-lg font-semibold text-gray-900 pr-4">
+                                    What if I need changes after the website is complete?
+                                </h4>
+                                <svg class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-600 leading-relaxed">
+                                <p>All packages include unlimited revisions during development and 30-90 days of post-launch support (depending on your package). After that, I offer ongoing maintenance and updates at $150/hour, or we can discuss a monthly maintenance plan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 5 -->
+                    <div class="faq-item bg-white rounded-lg shadow-sm mb-4 overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset hover:bg-gray-50 transition-colors duration-300" aria-expanded="false">
+                            <div class="flex justify-between items-center">
+                                <h4 class="text-lg font-semibold text-gray-900 pr-4">
+                                    How do you ensure my website will convert visitors into customers?
+                                </h4>
+                                <svg class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-600 leading-relaxed">
+                                <p>I focus on conversion-centered design principles: clear value propositions, strategic placement of call-to-action buttons, optimized user flows, fast loading times, and mobile-first design. Every element is designed with your business goals in mind, not just aesthetics.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 6 -->
+                    <div class="faq-item bg-white rounded-lg shadow-sm mb-4 overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset hover:bg-gray-50 transition-colors duration-300" aria-expanded="false">
+                            <div class="flex justify-between items-center">
+                                <h4 class="text-lg font-semibold text-gray-900 pr-4">
+                                    What platforms do you build websites on?
+                                </h4>
+                                <svg class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-600 leading-relaxed">
+                                <p>I specialize in modern, fast-loading websites using technologies like HTML5, CSS3, JavaScript, and popular frameworks. For content management, I work with WordPress, Webflow, and custom solutions depending on your needs. All websites are optimized for speed and SEO.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 7 -->
+                    <div class="faq-item bg-white rounded-lg shadow-sm mb-4 overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset hover:bg-gray-50 transition-colors duration-300" aria-expanded="false">
+                            <div class="flex justify-between items-center">
+                                <h4 class="text-lg font-semibold text-gray-900 pr-4">
+                                    Do you provide hosting and domain services?
+                                </h4>
+                                <svg class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-600 leading-relaxed">
+                                <p>I can help you choose and set up hosting and domain services, but you'll own these directly for better control and pricing. I'll guide you through the process and can manage the technical setup as part of your project.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 8 -->
+                    <div class="faq-item bg-white rounded-lg shadow-sm mb-4 overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-inset hover:bg-gray-50 transition-colors duration-300" aria-expanded="false">
+                            <div class="flex justify-between items-center">
+                                <h4 class="text-lg font-semibold text-gray-900 pr-4">
+                                    What information do you need to get started?
+                                </h4>
+                                <svg class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </div>
+                        </button>
+                        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="p-6 pt-0 text-gray-600 leading-relaxed">
+                                <p>Just fill out the contact form below with your current website (if you have one), project type, budget range, and a brief description of your goals. I'll take care of the rest and provide your free teardown within 48 hours.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact" class="py-20 bg-white" aria-label="Contact form">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16 fade-in-up">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Get Your Free Website Teardown</h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Ready to transform your website into a lead-generating machine? Fill out the form below and I'll send you a personalized 5-minute Loom video analysis plus a fixed-price quote within 48 hours.
+                    </p>
+                </div>
+                
+                <div class="max-w-2xl mx-auto">
+                    <!-- Contact Form -->
+                    <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" class="bg-gray-50 rounded-2xl p-8 shadow-lg" id="contact-form" novalidate>
+                        <!-- Honeypot field for spam protection -->
+                        <div class="hidden">
+                            <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+                        </div>
+                        
+                        <!-- Form Success/Error Messages -->
+                        <div id="form-messages" class="mb-6 hidden">
+                            <div id="success-message" class="bg-success text-white p-4 rounded-lg mb-4 hidden">
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span>Thank you! I'll send your free website teardown within 48 hours.</span>
+                                </div>
+                            </div>
+                            <div id="error-message" class="bg-error text-white p-4 rounded-lg mb-4 hidden">
+                                <div class="flex items-center">
+                                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"></path>
+                                    </svg>
+                                    <span>There was an error submitting your form. Please try again.</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Name Field -->
+                        <div class="mb-6">
+                            <label for="name" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Full Name *
+                            </label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                required 
+                                maxlength="100"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-colors duration-300 bg-white"
+                                placeholder="Enter your full name"
+                            >
+                            <div class="error-message text-error text-sm mt-1 hidden" id="name-error"></div>
+                        </div>
+                        
+                        <!-- Email Field -->
+                        <div class="mb-6">
+                            <label for="email" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Email Address *
+                            </label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-colors duration-300 bg-white"
+                                placeholder="Enter your email address"
+                            >
+                            <div class="error-message text-error text-sm mt-1 hidden" id="email-error"></div>
+                        </div>
+                        
+                        <!-- Website URL Field -->
+                        <div class="mb-6">
+                            <label for="website" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Current Website URL
+                                <span class="text-gray-500 font-normal">(optional)</span>
+                            </label>
+                            <input 
+                                type="url" 
+                                id="website" 
+                                name="website"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-colors duration-300 bg-white"
+                                placeholder="https://yourwebsite.com"
+                            >
+                            <div class="error-message text-error text-sm mt-1 hidden" id="website-error"></div>
+                            <p class="text-sm text-gray-500 mt-1">If you don't have a website yet, leave this blank</p>
+                        </div>
+                        
+                        <!-- Project Type Field -->
+                        <div class="mb-6">
+                            <label for="project-type" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Project Type *
+                            </label>
+                            <select 
+                                id="project-type" 
+                                name="project-type" 
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-colors duration-300 bg-white"
+                            >
+                                <option value="">Select your project type</option>
+                                <option value="new-site">New Website</option>
+                                <option value="redesign">Website Redesign</option>
+                                <option value="landing-page">Landing Page</option>
+                                <option value="ecommerce">E-commerce Store</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <div class="error-message text-error text-sm mt-1 hidden" id="project-type-error"></div>
+                        </div>
+                        
+                        <!-- Budget Range Field -->
+                        <div class="mb-6">
+                            <label for="budget-range" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Budget Range *
+                            </label>
+                            <select 
+                                id="budget-range" 
+                                name="budget-range" 
+                                required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-colors duration-300 bg-white"
+                            >
+                                <option value="">Select your budget range</option>
+                                <option value="under-2k">Under $2,000</option>
+                                <option value="2k-5k">$2,000 - $5,000</option>
+                                <option value="5k-10k">$5,000 - $10,000</option>
+                                <option value="10k-plus">$10,000+</option>
+                                <option value="discuss">Let's discuss</option>
+                            </select>
+                            <div class="error-message text-error text-sm mt-1 hidden" id="budget-range-error"></div>
+                        </div>
+                        
+                        <!-- Message Field -->
+                        <div class="mb-8">
+                            <label for="message" class="block text-sm font-semibold text-gray-700 mb-2">
+                                Project Details *
+                            </label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                required 
+                                maxlength="1000"
+                                rows="5"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition-colors duration-300 bg-white resize-vertical"
+                                placeholder="Tell me about your project goals, target audience, and any specific requirements..."
+                            ></textarea>
+                            <div class="flex justify-between items-center mt-1">
+                                <div class="error-message text-error text-sm hidden" id="message-error"></div>
+                                <div class="text-sm text-gray-500">
+                                    <span id="message-count">0</span>/1000 characters
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Submit Button -->
+                        <div class="text-center">
+                            <button 
+                                type="submit" 
+                                id="submit-button"
+                                class="bg-primary text-white text-lg font-semibold px-8 py-4 rounded-lg hover:bg-blue-700 transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
+                            >
+                                <span id="submit-text">Get My Free Website Teardown</span>
+                                <span id="submit-loading" class="hidden">
+                                    <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-white inline" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                    </svg>
+                                    Sending...
+                                </span>
+                            </button>
+                        </div>
+                        
+                        <!-- Privacy Notice -->
+                        <div class="mt-6 text-center">
+                            <p class="text-sm text-gray-500">
+                                By submitting this form, you agree to receive email communications from CtrlAltQ. 
+                                Your information is secure and will never be shared with third parties.
+                            </p>
+                        </div>
+                    </form>
+                    
+                    <!-- Alternative Contact Methods -->
+                    <div class="mt-12 text-center">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4">Prefer to reach out directly?</h3>
+                        <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+                            <a href="mailto:hello@ctrlaltq.com" class="flex items-center text-gray-600 hover:text-primary transition-colors duration-300">
+                                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                </svg>
+                                hello@ctrlaltq.com
+                            </a>
+                            <a href="https://linkedin.com/in/ctrlaltq" target="_blank" rel="noopener noreferrer" class="flex items-center text-gray-600 hover:text-primary transition-colors duration-300">
+                                <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.338 16.338H13.67V12.16c0-.995-.017-2.277-1.387-2.277-1.39 0-1.601 1.086-1.601 2.207v4.248H8.014v-8.59h2.559v1.174h.037c.356-.675 1.227-1.387 2.526-1.387 2.703 0 3.203 1.778 3.203 4.092v4.711zM5.005 6.575a1.548 1.548 0 11-.003-3.096 1.548 1.548 0 01.003 3.096zm-1.337 9.763H6.34v-8.59H3.667v8.59zM17.668 1H2.328C1.595 1 1 1.581 1 2.298v15.403C1 18.418 1.595 19 2.328 19h15.34c.734 0 1.332-.582 1.332-1.299V2.298C19 1.581 18.402 1 17.668 1z" clip-rule="evenodd"></path>
+                                </svg>
+                                Connect on LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12" role="contentinfo">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <!-- Brand and Description -->
+                <div class="text-center md:text-left">
+                    <div class="text-2xl font-bold text-white mb-4">CtrlAltQ</div>
+                    <p class="text-gray-400 leading-relaxed">
+                        Professional web design services focused on conversion optimization and user experience. 
+                        Transform your website into a lead-generating machine.
+                    </p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="text-center">
+                    <h3 class="text-lg font-semibold text-white mb-4">Quick Links</h3>
+                    <div class="space-y-2">
+                        <a href="#hero" class="smooth-scroll block text-gray-400 hover:text-white transition-colors duration-300">Home</a>
+                        <a href="#portfolio" class="smooth-scroll block text-gray-400 hover:text-white transition-colors duration-300">Portfolio</a>
+                        <a href="#services" class="smooth-scroll block text-gray-400 hover:text-white transition-colors duration-300">Services</a>
+                        <a href="#pricing" class="smooth-scroll block text-gray-400 hover:text-white transition-colors duration-300">Pricing</a>
+                        <a href="#faq" class="smooth-scroll block text-gray-400 hover:text-white transition-colors duration-300">FAQ</a>
+                        <a href="#contact" class="smooth-scroll block text-gray-400 hover:text-white transition-colors duration-300">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="text-center md:text-right">
+                    <h3 class="text-lg font-semibold text-white mb-4">Get In Touch</h3>
+                    <div class="space-y-3">
+                        <a href="mailto:hello@ctrlaltq.com" class="flex items-center justify-center md:justify-end text-gray-400 hover:text-white transition-colors duration-300">
+                            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            hello@ctrlaltq.com
+                        </a>
+                        
+                        <!-- Social Links -->
+                        <div class="flex justify-center md:justify-end space-x-4 mt-4">
+                            <a href="https://linkedin.com/in/ctrlaltq" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors duration-300" aria-label="LinkedIn Profile">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.338 16.338H13.67V12.16c0-.995-.017-2.277-1.387-2.277-1.39 0-1.601 1.086-1.601 2.207v4.248H8.014v-8.59h2.559v1.174h.037c.356-.675 1.227-1.387 2.526-1.387 2.703 0 3.203 1.778 3.203 4.092v4.711zM5.005 6.575a1.548 1.548 0 11-.003-3.096 1.548 1.548 0 01.003 3.096zm-1.337 9.763H6.34v-8.59H3.667v8.59zM17.668 1H2.328C1.595 1 1 1.581 1 2.298v15.403C1 18.418 1.595 19 2.328 19h15.34c.734 0 1.332-.582 1.332-1.299V2.298C19 1.581 18.402 1 17.668 1z" clip-rule="evenodd"></path>
+                                </svg>
+                            </a>
+                            <a href="https://twitter.com/ctrlaltq" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors duration-300" aria-label="Twitter Profile">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M6.29 18.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0020 3.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.073 4.073 0 01.8 7.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 010 16.407a11.616 11.616 0 006.29 1.84"></path>
+                                </svg>
+                            </a>
+                            <a href="https://github.com/ctrlaltq" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors duration-300" aria-label="GitHub Profile">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 0C4.477 0 0 4.484 0 10.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0110 4.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0020 10.017C20 4.484 15.522 0 10 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bottom Footer -->
+            <div class="border-t border-gray-800 pt-6">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm mb-4 md:mb-0">
+                        © 2024 CtrlAltQ. All rights reserved.
+                    </p>
+                    <div class="flex space-x-6">
+                        <a href="/privacy-policy" class="text-gray-400 hover:text-white text-sm transition-colors duration-300">Privacy Policy</a>
+                        <a href="/terms-of-service" class="text-gray-400 hover:text-white text-sm transition-colors duration-300">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Browser Compatibility Script (loaded first for polyfills) -->
+    <script src="js/browser-compatibility.js"></script>
+    
+    <!-- Performance monitoring (loaded early for accurate metrics) -->
+    <script src="js/performance-monitor.js" async></script>
+    
+    <!-- Custom JavaScript (loaded with defer for better performance) -->
+    <script src="js/main.js" defer></script>
+    
+    <!-- Responsive Design Testing Script -->
+    <script src="js/responsive-test.js" defer></script>
+</body>
+</html>

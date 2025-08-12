@@ -1,0 +1,1088 @@
+/* CtrlAltQ Website Styles */
+
+/* Global smooth transitions for professional feel */
+* {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+}
+
+/* Smooth transitions for hamburger menu */
+.hamburger-line-1, .hamburger-line-2, .hamburger-line-3 {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Enhanced button hover and focus states */
+button, 
+.btn, 
+a[class*="bg-"], 
+input[type="submit"], 
+input[type="button"] {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button:hover, 
+.btn:hover, 
+a[class*="bg-"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+button:active, 
+.btn:active, 
+a[class*="bg-"]:active {
+    transform: translateY(0);
+    transition-duration: 0.1s;
+}
+
+/* Focus states for accessibility */
+button:focus, 
+.btn:focus, 
+a:focus, 
+input:focus, 
+select:focus, 
+textarea:focus {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+/* Loading state animations */
+.loading {
+    position: relative;
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid transparent;
+    border-top: 2px solid currentColor;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* Ripple effect for buttons */
+.ripple {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.ripple:active::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* Mobile menu slide animation */
+#mobile-menu {
+    transition: all 0.3s ease-in-out;
+    transform-origin: top;
+}
+
+#mobile-menu.hidden {
+    opacity: 0;
+    transform: scaleY(0);
+}
+
+#mobile-menu:not(.hidden) {
+    opacity: 1;
+    transform: scaleY(1);
+}
+
+/* Enhanced smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Scroll-triggered animations */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fade-in-up.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fade-in-left {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fade-in-left.animate {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.fade-in-right {
+    opacity: 0;
+    transform: translateX(30px);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fade-in-right.animate {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.scale-in {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scale-in.animate {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Staggered animation delays */
+.animate-delay-100 { transition-delay: 0.1s; }
+.animate-delay-200 { transition-delay: 0.2s; }
+.animate-delay-300 { transition-delay: 0.3s; }
+.animate-delay-400 { transition-delay: 0.4s; }
+.animate-delay-500 { transition-delay: 0.5s; }
+
+/* Enhanced navigation link animations */
+.nav-link, .mobile-nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.nav-link:not([class*="bg-"])::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: #2563eb;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:not([class*="bg-"]):hover::after,
+.nav-link:not([class*="bg-"]).text-primary::after {
+    width: 100%;
+}
+
+.nav-link:not([class*="bg-"]):hover {
+    transform: translateY(-2px);
+}
+
+/* Mobile nav link animations */
+.mobile-nav-link {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.mobile-nav-link:hover {
+    transform: translateX(8px);
+    background-color: rgba(37, 99, 235, 0.05);
+}
+
+/* Focus styles for accessibility */
+.nav-link:focus, .mobile-nav-link:focus {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
+
+/* Hero section animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Bounce animation for scroll indicator */
+@keyframes bounce {
+    0%, 20%, 53%, 80%, 100% {
+        transform: translate3d(-50%, 0, 0);
+    }
+    40%, 43% {
+        transform: translate3d(-50%, -10px, 0);
+    }
+    70% {
+        transform: translate3d(-50%, -5px, 0);
+    }
+    90% {
+        transform: translate3d(-50%, -2px, 0);
+    }
+}
+
+.animate-bounce {
+    animation: bounce 2s infinite;
+}
+
+/* Portfolio item hover effects with enhanced animations */
+.portfolio-item {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.portfolio-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.05), rgba(16, 185, 129, 0.05));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: inherit;
+    z-index: 1;
+}
+
+.portfolio-item:hover::before {
+    opacity: 1;
+}
+
+.portfolio-item > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Portfolio image overlay effects */
+.portfolio-item .relative::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(16, 185, 129, 0.1));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.portfolio-item:hover .relative::before {
+    opacity: 1;
+}
+
+/* Smooth transitions for portfolio cards */
+.portfolio-item h3,
+.portfolio-item button {
+    transition: color 0.3s ease;
+}
+
+/* Portfolio grid responsive adjustments */
+@media (max-width: 768px) {
+    .portfolio-item {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Service card hover effects with enhanced animations */
+.service-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.03), rgba(16, 185, 129, 0.03));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+.service-card:hover::before {
+    opacity: 1;
+}
+
+.service-card > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Service card icon hover effects */
+.service-card .service-icon {
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+/* Service card title hover effects */
+.service-card h3 {
+    transition: color 0.3s ease;
+}
+
+.service-card:hover h3 {
+    color: #2563eb;
+}
+
+/* Service card responsive adjustments */
+@media (max-width: 1024px) {
+    .service-card {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .service-card {
+        padding: 1.5rem;
+    }
+}
+
+/* Pricing card hover effects with enhanced animations */
+.pricing-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.pricing-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.pricing-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.03), rgba(16, 185, 129, 0.03));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+.pricing-card:hover::before {
+    opacity: 1;
+}
+
+.pricing-card > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Pricing card CTA button enhancement */
+.pricing-card button,
+.pricing-card a[class*="bg-"] {
+    transition: all 0.3s ease;
+}
+
+.pricing-card:hover button,
+.pricing-card:hover a[class*="bg-"] {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px -8px rgba(37, 99, 235, 0.3);
+}
+
+/* Pricing card responsive adjustments */
+@media (max-width: 1024px) {
+    .pricing-card {
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .pricing-card {
+        padding: 1.5rem;
+    }
+    
+    .pricing-card .p-8 {
+        padding: 1.5rem;
+    }
+    
+    .pricing-card .pt-12 {
+        padding-top: 2rem;
+    }
+}
+
+/* FAQ Accordion Styles */
+.faq-item {
+    transition: all 0.3s ease;
+}
+
+.faq-question:hover {
+    background-color: #f9fafb;
+}
+
+.faq-question[aria-expanded="true"] .faq-icon {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
+}
+
+.faq-answer.expanded {
+    max-height: 500px;
+}
+
+/* FAQ responsive adjustments */
+@media (max-width: 768px) {
+    .faq-question {
+        padding: 1rem;
+    }
+    
+    .faq-answer .p-6 {
+        padding: 1rem;
+    }
+    
+    .faq-question h3 {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+}
+
+/* Enhanced Contact Form Styles */
+.border-error {
+    border-color: #dc2626 !important;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+    animation: shake 0.5s ease-in-out;
+}
+
+.error-message {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    animation: slideInDown 0.3s ease-out;
+}
+
+/* Form field enhanced states */
+#contact-form input,
+#contact-form select,
+#contact-form textarea {
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+#contact-form input:focus,
+#contact-form select:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    transform: translateY(-2px);
+}
+
+#contact-form input:hover,
+#contact-form select:hover,
+#contact-form textarea:hover {
+    border-color: #6b7280;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px -4px rgba(0, 0, 0, 0.1);
+}
+
+/* Form field validation success state */
+.form-field-valid {
+    border-color: #059669 !important;
+    box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.1);
+    animation: pulse-success 0.5s ease-in-out;
+}
+
+/* Form field typing animation */
+#contact-form input:not(:placeholder-shown),
+#contact-form select:not([value=""]),
+#contact-form textarea:not(:placeholder-shown) {
+    background-color: rgba(37, 99, 235, 0.02);
+}
+
+/* Shake animation for errors */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-4px); }
+    20%, 40%, 60%, 80% { transform: translateX(4px); }
+}
+
+/* Success pulse animation */
+@keyframes pulse-success {
+    0% { box-shadow: 0 0 0 0 rgba(5, 150, 105, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(5, 150, 105, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(5, 150, 105, 0); }
+}
+/* C
+ontact Form Styles */
+.border-error {
+    border-color: #dc2626 !important;
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+.error-message {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+/* Form field focus states */
+#contact-form input:focus,
+#contact-form select:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Form field hover states */
+#contact-form input:hover,
+#contact-form select:hover,
+#contact-form textarea:hover {
+    border-color: #6b7280;
+}
+
+/* Submit button loading animation */
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Form success/error message animations */
+#form-messages > div {
+    animation: slideInDown 0.3s ease-out;
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Form responsive adjustments */
+@media (max-width: 768px) {
+    #contact-form {
+        padding: 1.5rem;
+    }
+    
+    #contact-form input,
+    #contact-form select,
+    #contact-form textarea {
+        padding: 0.75rem;
+    }
+    
+    #submit-button {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+}
+
+/* Character counter styling */
+#message-count {
+    font-weight: 500;
+}
+
+/* Form field validation states */
+.form-field-valid {
+    border-color: #059669;
+    box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.1);
+}
+
+/* Footer responsive adjustments */
+@media (max-width: 768px) {
+    footer .flex-col {
+        gap: 1rem;
+    }
+    
+    footer .text-2xl {
+        font-size: 1.5rem;
+    }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .animate-bounce,
+    .animate-spin {
+        animation: none;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .border-error {
+        border-width: 2px;
+    }
+    
+    .error-message {
+        font-weight: 600;
+    }
+}
+
+/* Lazy loading styles */
+.lazy {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.loaded {
+    opacity: 1;
+}
+
+/* Placeholder for lazy loaded images */
+.lazy-placeholder {
+    background-color: #f3f4f6;
+    background-image: linear-gradient(45deg, #f9fafb 25%, transparent 25%), 
+                      linear-gradient(-45deg, #f9fafb 25%, transparent 25%), 
+                      linear-gradient(45deg, transparent 75%, #f9fafb 75%), 
+                      linear-gradient(-45deg, transparent 75%, #f9fafb 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+    animation: shimmer 1.5s infinite linear;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+    }
+    100% {
+        background-position: 20px 20px, 20px 30px, 30px 10px, 10px 20px;
+    }
+}
+
+/* Performance optimizations */
+* {
+    box-sizing: border-box;
+}
+
+/* Optimize font rendering */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+/* Optimize animations for performance */
+.portfolio-item,
+.service-card,
+.pricing-card {
+    will-change: transform;
+}
+
+.portfolio-item:hover,
+.service-card:hover,
+.pricing-card:hover {
+    will-change: auto;
+}
+
+/* Optimize scroll performance */
+.smooth-scroll {
+    scroll-behavior: smooth;
+}
+
+/* Reduce layout shifts */
+img {
+    height: auto;
+    max-width: 100%;
+}
+
+/* Interactive feedback enhancements */
+.interactive-feedback {
+    position: relative;
+    overflow: hidden;
+}
+
+.interactive-feedback::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.interactive-feedback:active::after {
+    width: 300px;
+    height: 300px;
+}
+
+/* Micro-animations for professional feel */
+.micro-bounce {
+    animation: micro-bounce 0.3s ease-in-out;
+}
+
+@keyframes micro-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+}
+
+.micro-pulse {
+    animation: micro-pulse 0.3s ease-in-out;
+}
+
+@keyframes micro-pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* Enhanced loading states */
+.btn-loading {
+    position: relative;
+    color: transparent !important;
+    pointer-events: none;
+}
+
+.btn-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid transparent;
+    border-top: 2px solid currentColor;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    color: inherit;
+}
+
+/* Progress indicators */
+.progress-bar {
+    width: 100%;
+    height: 4px;
+    background: rgba(37, 99, 235, 0.1);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #2563eb, #10b981);
+    border-radius: 2px;
+    transition: width 0.3s ease;
+    position: relative;
+}
+
+.progress-fill::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+/* Optimize critical rendering path */
+.hero-content {
+    contain: layout style paint;
+}
+
+/* Optimize repaints */
+.nav-link,
+.mobile-nav-link {
+    contain: layout style;
+}
+
+/* Enhanced Mobile Responsive Refinements */
+@media (max-width: 767px) {
+    /* Ensure all touch targets meet 44px minimum */
+    button, 
+    a:not(.nav-link):not(.mobile-nav-link), 
+    input[type="submit"], 
+    input[type="button"],
+    .faq-question {
+        min-height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 16px;
+    }
+    
+    /* Navigation touch targets */
+    .nav-link,
+    .mobile-nav-link {
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+        padding: 12px 16px;
+    }
+    
+    /* Form input improvements for mobile */
+    input, 
+    select, 
+    textarea {
+        min-height: 44px;
+        font-size: 16px; /* Prevents zoom on iOS */
+        padding: 12px 16px;
+    }
+    
+    /* Improved mobile typography */
+    h1 {
+        font-size: 2rem; /* 32px */
+        line-height: 1.2;
+        margin-bottom: 1rem;
+    }
+    
+    h2 {
+        font-size: 1.75rem; /* 28px */
+        line-height: 1.3;
+        margin-bottom: 0.875rem;
+    }
+    
+    h3 {
+        font-size: 1.5rem; /* 24px */
+        line-height: 1.3;
+        margin-bottom: 0.75rem;
+    }
+    
+    /* Body text optimization */
+    p, li {
+        font-size: 1rem; /* 16px */
+        line-height: 1.6;
+        margin-bottom: 1rem;
+    }
+    
+    /* Mobile spacing improvements */
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    section {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+    
+    /* Card spacing on mobile */
+    .portfolio-item,
+    .service-card,
+    .pricing-card {
+        margin-bottom: 1.5rem;
+    }
+    
+    /* Form spacing on mobile */
+    .mb-6 {
+        margin-bottom: 1.5rem;
+    }
+    
+    /* Hero section mobile optimization */
+    #hero {
+        min-height: 100vh;
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+    
+    #hero h1 {
+        font-size: 2.25rem; /* 36px */
+        line-height: 1.1;
+    }
+    
+    #hero p {
+        font-size: 1.125rem; /* 18px */
+        line-height: 1.5;
+    }
+    
+    /* Mobile CTA buttons */
+    #hero a {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 1rem;
+        padding: 1rem 2rem;
+        font-size: 1.125rem;
+    }
+    
+    /* FAQ mobile improvements */
+    .faq-question {
+        padding: 1rem;
+        text-align: left;
+        width: 100%;
+    }
+    
+    .faq-question h3 {
+        font-size: 1.125rem;
+        margin-bottom: 0;
+    }
+    
+    /* Contact form mobile optimization */
+    #contact-form {
+        padding: 1.5rem;
+    }
+    
+    #submit-button {
+        width: 100%;
+        padding: 1rem;
+        font-size: 1.125rem;
+        min-height: 48px;
+    }
+}
+
+/* Tablet-specific refinements */
+@media (min-width: 768px) and (max-width: 1023px) {
+    /* Tablet grid adjustments */
+    .grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Tablet typography */
+    h1 {
+        font-size: 3rem;
+    }
+    
+    h2 {
+        font-size: 2.25rem;
+    }
+    
+    /* Tablet spacing */
+    section {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+}
+
+/* Desktop refinements */
+@media (min-width: 1024px) {
+    /* Ensure proper grid layouts */
+    .grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    /* Desktop typography */
+    h1 {
+        font-size: 4rem;
+    }
+    
+    h2 {
+        font-size: 2.5rem;
+    }
+    
+    /* Desktop spacing */
+    section {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+}
+
+/* High DPI display optimizations */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    /* Sharper borders and shadows */
+    .border {
+        border-width: 0.5px;
+    }
+    
+    .shadow-lg {
+        box-shadow: 0 5px 15px -3px rgba(0, 0, 0, 0.1), 0 2px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+}
+
+/* Landscape mobile orientation */
+@media (max-width: 767px) and (orientation: landscape) {
+    #hero {
+        min-height: 100vh;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+    }
+    
+    #hero h1 {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    #hero p {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    
+    section {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+}
+
+/* Print styles */
+@media print {
+    .sticky,
+    #mobile-menu,
+    .animate-bounce,
+    #contact-form,
+    footer {
+        display: none !important;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.4;
+    }
+    
+    h1, h2, h3 {
+        page-break-after: avoid;
+    }
+    
+    .portfolio-item,
+    .service-card,
+    .pricing-card,
+    .faq-item {
+        page-break-inside: avoid;
+        margin-bottom: 1rem;
+    }
+}
